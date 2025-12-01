@@ -1,0 +1,34 @@
+
+body {
+  font-family: sans-serif;
+  background: #faf7f2;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  background: white;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  font-size: 18px;
+  font-weight: bold;
+  color: #c89d4e;
+}
+
+.cat-grid a,
+.product-card {
+  display: block;
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #e8ddc7;
+  color: #333;
+  text-decoration: none;
+}

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang='ar' dir='rtl'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Admin Dashboard</title>
+  <link rel='stylesheet' href='../css/style.css'>
+</head>
+<body>
+
+<h1>لوحة التحكم</h1>
+
+<div class='add-form'>
+  <input id='p_name' placeholder='اسم المنتج'>
+  <input id='p_price' placeholder='السعر'>
+  <input id='p_sale' placeholder='الخصم (اختياري)'>
+  <input id='p_cat' placeholder='التصنيف'>
+  <input id='p_img' type='file'>
+  <button onclick='addProduct()'>إضافة المنتج</button>
+</div>
+
+<div id='products-list'></div>
+
+<script src='../firebase.js'></script>
+<script src='../js/admin.js'></script>
+</body>
+</html>

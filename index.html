@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang='ar' dir='rtl'>
+<head>
+  <meta charset='UTF-8'>
+  <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+  <title>Hamsa Shop</title>
+  <link rel='stylesheet' href='css/style.css'>
+</head>
+<body>
+  <header class='header'>
+    <div class='menu-btn'>☰</div>
+    <div class='logo'>LOGO</div>
+    <div class='icons'>❤ 🔍</div>
+  </header>
+
+  <section class='hero'>
+    <div class='hero-banner'>Banner Placeholder</div>
+  </section>
+
+  <section class='categories'>
+    <h2>التصنيفات</h2>
+    <div class='cat-grid'>
+      <a href='products.html?cat=necklaces'>سلاسل استانلس</a>
+      <a href='products.html?cat=bracelets'>أساور استانلس</a>
+      <a href='products.html?cat=rings'>خواتم استانلس</a>
+      <a href='products.html?cat=anklets'>خلخال استانلس</a>
+      <a href='products.html?cat=pendants'>دلايات استانلس</a>
+    </div>
+  </section>
+
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-storage.js"></script>
+
+<script>
+  const firebaseConfig = {
+    apiKey: "AIzaSyCn8ImA_N-ExZynBGx4TaWg5YlaKo6fLXg",
+    authDomain: "hamsa-shop-b17d1.firebaseapp.com",
+    projectId: "hamsa-shop-b17d1",
+    storageBucket: "hamsa-shop-b17d1.firebasestorage.app",
+    messagingSenderId: "1078613120354",
+    appId: "1:1078613120354:web:db8ac54be4e97eb44e883b",
+    measurementId: "G-X2B6KN2FZS"
+  };
+
+  const app = firebase.initializeApp(firebaseConfig);
+  const db = firebase.firestore();
+  const storage = firebase.storage();
+</script>
+
+<script src="js/app.js"></script>
+</body>
+</html>
